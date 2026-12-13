@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f2e8">
+<meta name="description" content="Just Barber Jedlicze — Rynek 3. Strzyżenie od 55 zł, combo 90 zł, tata i syn 90 zł. Tel. 694 918 727.">
+<title>Just Barber — Rynek 3, Jedlicze</title>
+<style>
+:root{--bg:#f7f2e8;--card:#fffdf7;--ink:#26190f;--dim:#7a6a58;--line:#e6dcc9;--copper:#b4642d;--copper2:#8f4a1c;--sans:system-ui,'Segoe UI',Arial,sans-serif;--serif:Georgia,'Times New Roman',serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(700px 420px at 90% -10%,rgba(180,100,45,.10),transparent 60%),radial-gradient(600px 400px at -10% 110%,rgba(180,100,45,.07),transparent 60%)}
+.demo{position:fixed;left:14px;bottom:14px;z-index:99;display:flex;align-items:center;gap:8px;background:var(--copper);color:#fff;font-size:10px;font-weight:800;letter-spacing:2px;padding:10px 14px;border-radius:99px;box-shadow:0 8px 24px rgba(143,74,28,.35)}
+.demo i{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:14px;padding:14px 26px;transition:.3s;border-bottom:1px solid transparent}
+nav.sc{background:#f7f2e8f0;border-color:var(--line);backdrop-filter:blur(10px)}
+.logo{font-family:var(--serif);font-size:21px;font-weight:700;color:var(--ink);text-decoration:none}
+.logo b{color:var(--copper)}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{color:var(--dim);text-decoration:none;font-size:13px;font-weight:600;padding:8px 13px;border-radius:99px;transition:.2s}
+.links a:hover{color:var(--ink);background:#b4642d14}
+.links a.on{color:#fff;background:var(--copper)}
+.btn{display:inline-block;text-decoration:none;cursor:pointer;font-family:var(--sans);font-size:14px;font-weight:700;padding:13px 26px;border-radius:99px;border:1.5px solid var(--line);color:var(--ink);background:var(--card);transition:.2s;box-shadow:0 4px 14px rgba(38,25,15,.06)}
+.btn:hover{transform:translateY(-2px);border-color:var(--copper);box-shadow:0 12px 28px rgba(38,25,15,.12)}
+.btn.cu{background:linear-gradient(135deg,var(--copper),var(--copper2));color:#fff;border:0}
+.btn.cu:hover{box-shadow:0 12px 30px rgba(180,100,45,.4)}
+.btn.sm{padding:8px 15px;font-size:12px}
+.hero{max-width:860px;margin:0 auto;padding:150px 26px 60px;text-align:center;position:relative}
+.hero::after{content:"✂";position:absolute;right:-30px;top:60px;font-size:300px;color:var(--copper);opacity:.06;transform:rotate(-18deg);pointer-events:none}
+.chip{display:inline-block;background:#b4642d14;color:var(--copper2);border:1px solid #b4642d33;font-size:11px;font-weight:800;letter-spacing:3px;padding:8px 16px;border-radius:99px;margin-bottom:20px}
+h1{font-family:var(--serif);font-size:clamp(44px,8vw,76px);line-height:1.05;font-weight:700}
+h1 b{color:var(--copper)}
+.lead{color:var(--dim);font-size:17px;max-width:520px;margin:20px auto 30px}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+section{max-width:960px;margin:0 auto;padding:70px 26px;scroll-margin-top:70px;position:relative}
+.head{text-align:center;margin-bottom:36px}
+.head .chip{margin-bottom:12px}
+h2{font-family:var(--serif);font-size:clamp(28px,4.5vw,42px)}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pcard{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:24px 26px;display:flex;align-items:center;gap:16px;transition:.22s;box-shadow:0 6px 18px rgba(38,25,15,.05)}
+.pcard:hover{transform:translateY(-3px);border-color:var(--copper);box-shadow:0 16px 36px rgba(38,25,15,.12)}
+.pcard .ic{width:46px;height:46px;flex-shrink:0;border-radius:14px;background:#b4642d14;color:var(--copper);display:flex;align-items:center;justify-content:center;font-size:20px}
+.pcard h3{font-size:16px}
+.pcard p{color:var(--dim);font-size:12px}
+.pcard .pr{margin-left:auto;font-family:var(--serif);font-size:24px;font-weight:700;color:var(--copper);white-space:nowrap}
+.duo{grid-column:1/-1;background:linear-gradient(120deg,var(--copper),var(--copper2));border:0;color:#fff}
+.duo .ic{background:#ffffff22;color:#fff}
+.duo p{color:#ffe9d6}
+.duo .pr{color:#fff;font-size:28px}
+.duo:hover{box-shadow:0 18px 40px rgba(180,100,45,.45)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.fcard{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:26px;text-align:center;transition:.22s}
+.fcard:hover{transform:translateY(-4px);border-color:var(--copper)}
+.fcard .ic{font-size:28px}
+.fcard h3{font-family:var(--serif);font-size:18px;margin:12px 0 8px}
+.fcard p{color:var(--dim);font-size:13px}
+.kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:24px}
+.kcard{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:24px}
+.kcard .k{font-size:10px;font-weight:800;letter-spacing:3px;color:var(--copper);display:block;margin-bottom:10px}
+.kcard a,.kcard b{color:var(--ink);font-size:16px;font-weight:700;text-decoration:none;word-break:break-word}
+.kcard a:hover{color:var(--copper)}
+.kcard p{color:var(--dim);font-size:12px;margin-top:8px}
+.bigcta{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--card);border:1.5px solid var(--copper);border-radius:20px;padding:30px}
+.bigcta h3{font-family:var(--serif);font-size:24px}
+.bigcta p{color:var(--dim);font-size:13px}
+footer{border-top:1px solid var(--line);padding:26px;text-align:center;color:var(--dim);font-size:12px}
+footer b{color:var(--copper)}
+#toast{position:fixed;left:50%;bottom:70px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;font-weight:700;font-size:13px;padding:11px 20px;border-radius:99px;opacity:0;pointer-events:none;transition:.3s;z-index:100}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .65s,transform .65s}
+.rv.in{opacity:1;transform:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+@media(max-width:820px){.pgrid,.cards3,.kgrid{grid-template-columns:1fr}.links a:not(.keep){display:none}.hero{padding-top:120px}.hero::after{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="demo"><i></i>WERSJA DEMONSTRACYJNA</div>
+<nav id="nav">
+  <a class="logo" href="#start">Just <b>Barber</b></a>
+  <div class="links">
+    <a href="#cennik">Cennik</a><a href="#onas">O nas</a><a href="#kontakt">Kontakt</a>
+    <a class="keep" href="tel:+48694918727" style="color:var(--copper)">694 918 727</a>
+  </div>
+</nav>
+<header class="hero" id="start">
+  <div class="chip">JEDLICZE · RYNEK 3</div>
+  <h1>Just Barber<b>.</b></h1>
+  <p class="lead">Dobrze ostrzyżony. Po prostu. Uczciwe ceny, spokojna atmosfera i fotel w samym rynku Jedlicza — dla Ciebie, Twojego syna i Waszej wspólnej wizyty.</p>
+  <div class="row"><a class="btn cu" href="tel:+48694918727">✆ Zadzwoń: 694 918 727</a><a class="btn" href="#cennik">Zobacz cennik ↓</a></div>
+</header>
+<main>
+<section id="cennik">
+  <div class="head rv"><div class="chip">PROSTO I UCZCIWIE</div><h2>Cennik</h2></div>
+  <div class="pgrid">
+    <div class="pcard rv"><div class="ic">✂</div><div><h3>Strzyżenie</h3><p>Klasyczne męskie cięcie</p></div><span class="pr">55 zł</span></div>
+    <div class="pcard rv"><div class="ic">💧</div><div><h3>Strzyżenie z myciem</h3><p>Mycie, cięcie, stylizacja</p></div><span class="pr">60 zł</span></div>
+    <div class="pcard rv"><div class="ic">🧒</div><div><h3>Strzyżenie dziecięce</h3><p>Pierwsze i kolejne cięcia dla najmłodszych</p></div><span class="pr">50 zł</span></div>
+    <div class="pcard rv"><div class="ic">🪒</div><div><h3>Broda</h3><p>Trymowanie i kontury zarostu</p></div><span class="pr">50 zł</span></div>
+    <div class="pcard rv"><div class="ic">⚡</div><div><h3>Combo</h3><p>Strzyżenie + broda</p></div><span class="pr">90 zł</span></div>
+    <div class="pcard duo rv"><div class="ic">👨‍👦</div><div><h3>Tata i Syn</h3><p>Wspólna wizyta dla dwóch pokoleń — strzyżenie dla taty i syna</p></div><span class="pr">90 zł</span></div>
+  </div>
+</section>
+<section id="onas">
+  <div class="head rv"><div class="chip">DLACZEGO JUST</div><h2>Bez kombinowania</h2></div>
+  <div class="cards3">
+    <div class="fcard rv"><div class="ic">⏱</div><h3>Bez pośpiechu</h3><p>Każdy klient dostaje swój czas w fotelu. Cięcie dopracowane, nie odtaśmowane.</p></div>
+    <div class="fcard rv"><div class="ic">🧸</div><h3>Przyjaźnie dla dzieci</h3><p>Spokojne podejście do najmłodszych i pakiet Tata i Syn dla wspólnej wizyty.</p></div>
+    <div class="fcard rv"><div class="ic">📍</div><h3>W samym rynku</h3><p>Rynek 3 w Jedliczu — trafisz tu z każdego końca miasta, dosłownie i w przenośni.</p></div>
+  </div>
+</section>
+<section id="kontakt">
+  <div class="head rv"><div class="chip">WPADNIJ DO NAS</div><h2>Kontakt</h2></div>
+  <div class="kgrid">
+    <div class="kcard rv"><span class="k">ADRES</span><b>Rynek 3<br>38-460 Jedlicze</b><p><a href="https://maps.google.com/?q=Rynek+3%2C+38-460+Jedlicze" target="_blank" rel="noopener">Wyznacz trasę →</a></p></div>
+    <div class="kcard rv"><span class="k">TELEFON</span><a href="tel:+48694918727">694 918 727</a><p><button class="btn sm" data-copy="694 918 727">Kopiuj numer</button></p></div>
+    <div class="kcard rv"><span class="k">E-MAIL</span><a href="mailto:justbarberjedlicze@gmail.com">justbarberjedlicze@gmail.com</a><p>Napisz w sprawie terminu.</p></div>
+  </div>
+  <div class="bigcta rv"><div><h3>Fotel czeka.</h3><p>Zadzwoń, umów godzinę i przyjdź po świeże cięcie.</p></div><a class="btn cu" href="tel:+48694918727">✆ Umów wizytę</a></div>
+</section>
+</main>
+<footer>© <span id="yr"></span> <b>Just Barber</b> · Rynek 3, 38-460 Jedlicze · Strona demonstracyjna — projekt przykładowy, nie jest oficjalną stroną salonu.</footer>
+<div id="toast" role="status"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+$('yr').textContent=new Date().getFullYear();
+const nav=$('nav');
+addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>24),{passive:true});
+if('IntersectionObserver'in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  const links=[...document.querySelectorAll('.links a[href^="#"]')];
+  const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+  ['cennik','onas','kontakt'].forEach(id=>{const el=$(id);el&&so.observe(el)});
+}else document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
+function toast(t){const el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('show'),1900)}
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);toast('Skopiowano numer ✓')}catch(e){toast('Numer: '+b.dataset.copy)}}));
+</script>
+</body>
+</html>

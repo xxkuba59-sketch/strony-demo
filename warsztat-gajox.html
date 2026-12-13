@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a2b46">
+<meta name="description" content="Warsztat samochodowy GAJOX — Pyrzyce, ul. Lipiańska 23. Holowanie, diagnostyka komputerowa, remonty silników, regeneracja głowic, zawieszenie, oleje, klimatyzacja. Tel. 531 553 098.">
+<title>Warsztat GAJOX — ul. Lipiańska 23, Pyrzyce</title>
+<style>
+:root{--bg:#0a2b46;--panel:#0d3352;--line:#1d4a6e;--cy:#5fd4ff;--amber:#ffc857;--ink:#eaf6ff;--dim:#8fb4cc;--mono:ui-monospace,'Cascadia Code',Menlo,Consolas,monospace;--sans:system-ui,'Segoe UI',Arial,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(95,212,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(95,212,255,.06) 1px,transparent 1px);background-size:28px 28px}
+.demo{position:fixed;right:14px;bottom:14px;z-index:99;display:flex;align-items:center;gap:8px;background:#0a2b46ee;border:1.5px solid var(--cy);color:var(--cy);font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:2px;padding:9px 13px;backdrop-filter:blur(6px)}
+.demo i{width:7px;height:7px;border-radius:50%;background:var(--cy);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:14px;padding:13px 24px;transition:.3s;border-bottom:1px solid transparent}
+nav.sc{background:#0a2b46f0;border-color:var(--line);backdrop-filter:blur(10px)}
+.logo{font-family:var(--mono);font-size:19px;font-weight:700;color:var(--cy);text-decoration:none;letter-spacing:3px}
+.logo b{color:var(--ink)}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{color:var(--dim);text-decoration:none;font-family:var(--mono);font-size:12px;letter-spacing:1px;padding:8px 12px;border-radius:4px;transition:.2s}
+.links a:hover{color:var(--ink);background:#5fd4ff12}
+.links a.on{color:var(--cy);background:#5fd4ff1a;box-shadow:inset 0 0 0 1px #5fd4ff44}
+.btn{display:inline-block;text-decoration:none;cursor:pointer;font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:1px;padding:13px 24px;border-radius:4px;border:1px solid var(--cy);color:var(--cy);background:transparent;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 0 1px var(--cy),0 12px 30px #00000066;background:#5fd4ff12}
+.btn.cy{background:var(--cy);color:#062036;border:0}
+.btn.cy:hover{box-shadow:0 12px 32px rgba(95,212,255,.35)}
+.btn.sm{padding:8px 14px;font-size:11px}
+.hero{max-width:1080px;margin:0 auto;padding:150px 24px 66px;display:grid;grid-template-columns:1fr auto;gap:44px;align-items:center;position:relative}
+.eyebrow{color:var(--cy);font-family:var(--mono);font-size:11px;letter-spacing:4px;margin-bottom:16px}
+h1{font-family:var(--mono);font-size:clamp(46px,9vw,92px);line-height:1;font-weight:700;letter-spacing:6px}
+h1 span{display:block;font-size:.28em;color:var(--dim);letter-spacing:8px;margin-top:10px}
+.lead{color:var(--dim);font-size:16px;max-width:480px;margin:20px 0 28px}
+.lead b{color:var(--ink)}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.blueprint{width:290px;flex-shrink:0;filter:drop-shadow(0 0 24px rgba(95,212,255,.2))}
+section{max-width:1080px;margin:0 auto;padding:74px 24px;scroll-margin-top:70px;position:relative}
+.head{display:flex;align-items:baseline;gap:16px;margin-bottom:32px;flex-wrap:wrap}
+.head .tag{font-family:var(--mono);color:var(--cy);font-size:12px;letter-spacing:2px}
+h2{font-family:var(--mono);font-size:clamp(24px,4vw,36px);letter-spacing:3px;text-transform:uppercase}
+.head .line{flex:1;height:1px;background:linear-gradient(90deg,var(--cy),transparent);min-width:60px}
+.mods{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.mod{border:1px dashed #5fd4ff55;background:var(--panel);padding:24px;position:relative;transition:.22s}
+.mod:hover{border-style:solid;border-color:var(--cy);transform:translateY(-3px);box-shadow:0 16px 40px #00000066}
+.mod::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--cy);border-left:2px solid var(--cy)}
+.mod::after{content:"";position:absolute;bottom:-1px;right:-1px;width:14px;height:14px;border-bottom:2px solid var(--cy);border-right:2px solid var(--cy)}
+.mod .code{font-family:var(--mono);font-size:11px;color:var(--cy);letter-spacing:2px}
+.mod h3{font-family:var(--mono);font-size:17px;letter-spacing:1px;text-transform:uppercase;margin:10px 0 8px}
+.mod p{color:var(--dim);font-size:13px}
+.mod.warn{border-color:#ffc85766}
+.mod.warn::before,.mod.warn::after{border-color:var(--amber)}
+.mod.warn .code{color:var(--amber)}
+.stamp{margin-top:24px;display:inline-block;border:2px dashed var(--amber);color:var(--amber);font-family:var(--mono);font-size:clamp(13px,2.2vw,17px);letter-spacing:2px;padding:16px 24px;transform:rotate(-1deg)}
+.stamp a{color:var(--ink);text-decoration:none}
+.stamp a:hover{color:var(--amber)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.about p{color:var(--dim);font-size:15px}
+.about p b{color:var(--ink)}
+.specs{list-style:none;border:1px dashed #5fd4ff55}
+.specs li{padding:14px 18px;border-bottom:1px dashed #5fd4ff33;font-family:var(--mono);font-size:13px;display:flex;gap:12px;letter-spacing:.5px}
+.specs li:last-child{border-bottom:0}
+.specs li::before{content:"▸";color:var(--cy)}
+.kpanel{border:1px solid var(--line);background:var(--panel)}
+.krow{display:flex;align-items:center;gap:18px;padding:22px 24px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.krow:last-child{border-bottom:0}
+.krow .k{font-family:var(--mono);font-size:11px;letter-spacing:3px;color:var(--cy);width:100px;text-transform:uppercase}
+.krow a,.krow b{color:var(--ink);font-size:clamp(15px,2.6vw,22px);font-weight:700;text-decoration:none;word-break:break-word}
+.krow a:hover{color:var(--cy)}
+.krow .sp{flex:1}
+.bigcta{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border:1px solid var(--cy);background:#5fd4ff0d;padding:28px}
+.bigcta h3{font-family:var(--mono);font-size:19px;letter-spacing:1px;text-transform:uppercase}
+.bigcta p{color:var(--dim);font-size:13px}
+footer{border-top:1px solid var(--line);padding:26px;text-align:center;color:var(--dim);font-size:12px;font-family:var(--mono)}
+footer b{color:var(--cy)}
+#toast{position:fixed;left:50%;bottom:70px;transform:translateX(-50%) translateY(20px);background:var(--cy);color:#062036;font-weight:700;font-size:13px;padding:11px 20px;border-radius:4px;opacity:0;pointer-events:none;transition:.3s;z-index:100;font-family:var(--mono)}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .65s,transform .65s}
+.rv.in{opacity:1;transform:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:120px}.blueprint{width:100%;max-width:320px}.mods,.about{grid-template-columns:1fr}.links a:not(.keep){display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="demo"><i></i>WERSJA DEMONSTRACYJNA</div>
+<nav id="nav">
+  <a class="logo" href="#start">GAJOX<b>_</b></a>
+  <div class="links">
+    <a href="#uslugi">Usługi</a><a href="#onas">O nas</a><a href="#kontakt">Kontakt</a>
+    <a class="keep" href="tel:+48531553098" style="color:var(--cy)">531 553 098</a>
+  </div>
+</nav>
+<header class="hero" id="start">
+  <div>
+    <div class="eyebrow">PYRZYCE · UL. LIPIAŃSKA 23 · MODUŁ: WARSZTAT</div>
+    <h1>GAJOX<span>WARSZTAT SAMOCHODOWY</span></h1>
+    <p class="lead">Od holowania po remont silnika — <b>pełna ścieżka naprawy w jednym warsztacie</b>. Diagnostyka komputerowa, głowice, zawieszenie, oleje i klimatyzacja. Lipiańska 23, Pyrzyce.</p>
+    <div class="row"><a class="btn cy" href="tel:+48531553098">✆ Zadzwoń: 531 553 098</a><a class="btn" href="#uslugi">Lista modułów ↓</a></div>
+  </div>
+  <svg class="blueprint rv" viewBox="0 0 240 100" role="img" aria-label="Schematyczny rysunek samochodu">
+    <path d="M12 64h16a16 16 0 0 1 32 0h96a16 16 0 0 1 32 0h34v-12q0-8-10-10l-26-6-20-16q-6-5-16-5h-52q-10 0-16 6L70 36l-46 8q-12 3-12 12z" fill="none" stroke="#5fd4ff" stroke-width="2"/>
+    <path d="M92 20l-14 14h44V20zM130 20v14h36l-14-14z" fill="none" stroke="#5fd4ff" stroke-width="1.5"/>
+    <circle cx="44" cy="64" r="13" fill="none" stroke="#5fd4ff" stroke-width="2"/><circle cx="172" cy="64" r="13" fill="none" stroke="#5fd4ff" stroke-width="2"/>
+    <path d="M12 86h212M12 82v8M224 82v8" stroke="#5fd4ff" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="12" cy="12" r="4" fill="none" stroke="#ffc857"/><path d="M8 12h8M12 8v8" stroke="#ffc857"/>
+  </svg>
+</header>
+<main>
+<section id="uslugi">
+  <div class="head rv"><span class="tag">SPECYFIKACJA / 07</span><h2>Usługi</h2><span class="line"></span></div>
+  <div class="mods">
+    <div class="mod warn rv"><span class="code">MOD.01 · POMOC DROGOWA</span><h3>Holowanie</h3><p>Auto odmówiło jazdy? Przyjedziemy i przetransportujemy je do warsztatu.</p></div>
+    <div class="mod rv"><span class="code">MOD.02</span><h3>Diagnostyka komputerowa</h3><p>Odczyt błędów i parametrów sterowników — szukamy przyczyny, nie objawów.</p></div>
+    <div class="mod rv"><span class="code">MOD.03</span><h3>Remonty silników</h3><p>Kompleksowe remonty jednostek napędowych, krok po kroku, z pomiarami.</p></div>
+    <div class="mod rv"><span class="code">MOD.04</span><h3>Regeneracja głowic</h3><p>Sprawdzenie szczelności, obróbka i przywrócenie głowicy do sprawności.</p></div>
+    <div class="mod rv"><span class="code">MOD.05</span><h3>Zawieszenie</h3><p>Naprawa elementów zawieszenia — koniec stuków i pływania na drodze.</p></div>
+    <div class="mod rv"><span class="code">MOD.06</span><h3>Oleje</h3><p>Wymiana oleju i płynów eksploatacyjnych dobranych do silnika.</p></div>
+    <div class="mod rv"><span class="code">MOD.07</span><h3>Klimatyzacja</h3><p>Obsługa układu klimatyzacji, żeby w kabinie było przyjemnie w każdą pogodę.</p></div>
+    <div class="mod rv" style="display:flex;align-items:center;justify-content:center"><span class="code" style="font-size:15px;text-align:center">GAJOX<br>PYRZYCE ▸</span></div>
+  </div>
+  <div class="stamp rv">WYCENA PO DIAGNOZIE — <a href="tel:+48531553098">TEL. 531 553 098</a></div>
+</section>
+<section id="onas">
+  <div class="head rv"><span class="tag">PROCEDURA</span><h2>Jak działamy</h2><span class="line"></span></div>
+  <div class="about">
+    <p class="rv"><b>Naprawa to proces, nie zgadywanka.</b> W GAJOX zaczynamy od diagnozy, ustalamy zakres i dopiero potem bierzemy się za klucze. Remonty silników i regenerację głowic prowadzimy z pomiarami na każdym etapie.<br><br>Warsztat znajdziesz przy <b>ul. Lipiańskiej 23 w Pyrzycach</b>. Jeśli auto nie dojedzie — mamy holowanie.</p>
+    <ul class="specs rv">
+      <li>01 · Telefon i opis problemu</li>
+      <li>02 · Holowanie lub wizyta w warsztacie</li>
+      <li>03 · Diagnostyka i ustalenie zakresu</li>
+      <li>04 · Naprawa i odbiór auta</li>
+    </ul>
+  </div>
+</section>
+<section id="kontakt">
+  <div class="head rv"><span class="tag">PUNKT DOSTĘPU</span><h2>Kontakt</h2><span class="line"></span></div>
+  <div class="kpanel rv">
+    <div class="krow"><span class="k">Telefon</span><a href="tel:+48531553098">531 553 098</a><span class="sp"></span><button class="btn sm" data-copy="531 553 098">Kopiuj</button></div>
+    <div class="krow"><span class="k">E-mail</span><a href="mailto:gajox.pyrzyce@gmail.com">gajox.pyrzyce@gmail.com</a></div>
+    <div class="krow"><span class="k">Adres</span><b>ul. Lipiańska 23 · 74-200 Pyrzyce</b><span class="sp"></span><a class="btn sm" href="https://maps.google.com/?q=Lipia%C5%84ska+23%2C+74-200+Pyrzyce" target="_blank" rel="noopener">Trasa →</a></div>
+  </div>
+  <div class="bigcta rv"><div><h3>Auto wymaga interwencji?</h3><p>Zadzwoń — powiemy, co dalej, i umówimy termin.</p></div><a class="btn cy" href="tel:+48531553098">✆ Zgłoś problem</a></div>
+</section>
+</main>
+<footer>© <span id="yr"></span> <b>WARSZTAT SAMOCHODOWY GAJOX</b> · UL. LIPIAŃSKA 23, 74-200 PYRZYCE · STRONA DEMONSTRACYJNA — PROJEKT PRZYKŁADOWY, NIE JEST OFICJALNĄ STRONĄ WARSZTATU.</footer>
+<div id="toast" role="status"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+$('yr').textContent=new Date().getFullYear();
+const nav=$('nav');
+addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>24),{passive:true});
+if('IntersectionObserver'in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  const links=[...document.querySelectorAll('.links a[href^="#"]')];
+  const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+  ['uslugi','onas','kontakt'].forEach(id=>{const el=$(id);el&&so.observe(el)});
+}else document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
+function toast(t){const el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('show'),1900)}
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);toast('Skopiowano numer ✓')}catch(e){toast('Numer: '+b.dataset.copy)}}));
+</script>
+</body>
+</html>

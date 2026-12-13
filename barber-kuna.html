@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1712">
+<meta name="description" content="Barber Kuna Nysa — ul. Tkacka 7/3U. Strzyżenie klasyczne 70 zł, maszynką 60 zł, combo 120 zł. Tel. 721 813 247.">
+<title>Barber Kuna — ul. Tkacka 7/3U, Nysa</title>
+<style>
+:root{--bg:#0d1712;--panel:#14211a;--line:#28382e;--rust:#e07b39;--cream:#ece2cf;--moss:#7fa07a;--dim:#9aa894;--sans:system-ui,'Segoe UI',Arial,sans-serif;--mono:ui-monospace,'Cascadia Code',Menlo,Consolas,monospace;--serif:Georgia,'Times New Roman',serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:var(--sans);line-height:1.65;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(720px 440px at 88% -8%,rgba(224,123,57,.10),transparent 60%),radial-gradient(620px 420px at -10% 105%,rgba(127,160,122,.08),transparent 60%)}
+.demo{position:fixed;left:14px;bottom:14px;z-index:99;display:flex;align-items:center;gap:8px;background:#0d1712ee;border:1.5px solid var(--rust);color:var(--rust);font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:2px;padding:9px 13px;border-radius:8px;backdrop-filter:blur(6px)}
+.demo i{width:7px;height:7px;border-radius:50%;background:var(--rust);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:14px;padding:13px 26px;transition:.3s;border-bottom:1px solid transparent}
+nav.sc{background:#0d1712f0;border-color:var(--line);backdrop-filter:blur(10px)}
+.logo{font-family:var(--serif);font-size:20px;color:var(--cream);text-decoration:none}
+.logo b{color:var(--rust)}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{color:var(--dim);text-decoration:none;font-family:var(--mono);font-size:12px;letter-spacing:1px;padding:8px 12px;border-radius:8px;transition:.2s}
+.links a:hover{color:var(--cream);background:#ffffff0a}
+.links a.on{color:var(--rust);background:#e07b3914}
+.btn{display:inline-block;text-decoration:none;cursor:pointer;font-family:var(--sans);font-size:14px;font-weight:700;padding:13px 25px;border-radius:10px;border:1px solid var(--line);color:var(--cream);background:var(--panel);transition:.2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--rust);box-shadow:0 12px 30px #00000077}
+.btn.ru{background:linear-gradient(135deg,var(--rust),#b85a22);color:#1c0f06;border:0}
+.btn.ru:hover{box-shadow:0 12px 32px rgba(224,123,57,.35)}
+.btn.sm{padding:8px 15px;font-size:12px}
+.hero{max-width:1020px;margin:0 auto;padding:150px 26px 66px;display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.hex{width:150px;height:150px;flex-shrink:0;filter:drop-shadow(0 0 30px rgba(224,123,57,.25))}
+.eyebrow{color:var(--rust);font-family:var(--mono);font-size:11px;letter-spacing:4px;margin-bottom:14px}
+h1{font-family:var(--serif);font-size:clamp(40px,7vw,66px);line-height:1.05;font-weight:600}
+h1 em{color:var(--rust);font-style:italic}
+.lead{color:var(--dim);font-size:16px;max-width:500px;margin:18px 0 26px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.strip{border-block:1px solid var(--line);padding:13px 26px;text-align:center;color:var(--dim);font-family:var(--mono);font-size:11px;letter-spacing:3px}
+.strip b{color:var(--moss);font-weight:400;padding:0 10px}
+section{max-width:1020px;margin:0 auto;padding:74px 26px;scroll-margin-top:70px}
+.head{margin-bottom:32px}
+.head .eyebrow{margin-bottom:8px}
+h2{font-family:var(--serif);font-size:clamp(28px,4.5vw,40px);font-weight:600}
+.menu{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 26px}
+.mrow{display:flex;align-items:baseline;gap:14px;padding:19px 6px;border-bottom:1px dashed var(--line);transition:.2s;border-radius:8px}
+.mrow:last-child{border-bottom:0}
+.mrow:hover{background:#e07b390d;padding-left:14px}
+.mrow .nm{font-size:17px;font-weight:600}
+.mrow .ds{display:block;font-size:12px;color:var(--dim);font-weight:400}
+.dots{flex:1;border-bottom:2px dotted #3c4f42;transform:translateY(-4px)}
+.price{font-family:var(--mono);font-size:19px;color:var(--rust);white-space:nowrap;transition:.2s}
+.mrow:hover .price{transform:scale(1.07)}
+.note{color:var(--dim);font-family:var(--mono);font-size:11px;letter-spacing:1px;margin-top:14px}
+.note b{color:var(--moss)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;transition:.25s}
+.fcard:hover{transform:translateY(-4px);border-color:var(--rust);box-shadow:0 16px 40px #00000077}
+.fcard .ic{font-size:26px}
+.fcard h3{font-family:var(--serif);font-size:19px;margin:12px 0 8px}
+.fcard p{color:var(--dim);font-size:13px}
+.kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+.kcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.kcard .k{font-family:var(--mono);font-size:10px;letter-spacing:3px;color:var(--rust);display:block;margin-bottom:10px}
+.kcard a,.kcard b{color:var(--cream);font-size:16px;font-weight:600;text-decoration:none;word-break:break-word}
+.kcard a:hover{color:var(--rust)}
+.kcard p{color:var(--dim);font-size:12px;margin-top:8px}
+.bigcta{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(120deg,#1b2a20,#14211a);border:1px solid var(--rust);border-radius:16px;padding:30px}
+.bigcta h3{font-family:var(--serif);font-size:24px}
+.bigcta p{color:var(--dim);font-size:13px}
+footer{border-top:1px solid var(--line);padding:26px;text-align:center;color:var(--dim);font-size:12px}
+footer b{color:var(--rust)}
+#toast{position:fixed;left:50%;bottom:70px;transform:translateX(-50%) translateY(20px);background:var(--rust);color:#1c0f06;font-weight:700;font-size:13px;padding:11px 20px;border-radius:99px;opacity:0;pointer-events:none;transition:.3s;z-index:100}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .65s,transform .65s}
+.rv.in{opacity:1;transform:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:120px}.hex{width:110px;height:110px}.cards3,.kgrid{grid-template-columns:1fr}.links a:not(.keep){display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="demo"><i></i>WERSJA DEMONSTRACYJNA</div>
+<nav id="nav">
+  <a class="logo" href="#start">Barber <b>Kuna</b></a>
+  <div class="links">
+    <a href="#cennik">Cennik</a><a href="#onas">O nas</a><a href="#kontakt">Kontakt</a>
+    <a class="keep" href="tel:+48721813247" style="color:var(--rust)">721 813 247</a>
+  </div>
+</nav>
+<header class="hero" id="start">
+  <svg class="hex rv" viewBox="0 0 100 100" role="img" aria-label="Logo Barber Kuna">
+    <path d="M50 4 90 27v46L50 96 10 73V27z" fill="#14211a" stroke="#e07b39" stroke-width="3.5"/>
+    <path d="M50 12 83 31v38L50 88 17 69V31z" fill="none" stroke="#28382e" stroke-width="1.5"/>
+    <text x="50" y="64" text-anchor="middle" font-size="42" font-family="Georgia,serif" fill="#ece2cf">K</text>
+    <circle cx="30" cy="76" r="2.4" fill="#e07b39"/><circle cx="50" cy="80" r="2.4" fill="#e07b39"/><circle cx="70" cy="76" r="2.4" fill="#e07b39"/>
+  </svg>
+  <div>
+    <div class="eyebrow">NYSA · UL. TKACKA 7/3U</div>
+    <h1>Barber <em>Kuna</em></h1>
+    <p class="lead">Sprytne cięcia w sercu Nysy. Rzemieślnicza precyzja, leśny spokój i fotel, z którego wychodzisz ostrzejszy niż kuna — przy Tkackiej 7/3U.</p>
+    <div class="row"><a class="btn ru" href="tel:+48721813247">✆ Zadzwoń: 721 813 247</a><a class="btn" href="#cennik">Zobacz cennik ↓</a></div>
+  </div>
+</header>
+<div class="strip">STRZYŻENIA <b>✂</b> GOLenie GŁOWY <b>✂</b> BRODA <b>✂</b> COMBO</div>
+<main>
+<section id="cennik">
+  <div class="head rv"><div class="eyebrow">OFERTA</div><h2>Cennik</h2></div>
+  <div class="menu rv">
+    <div class="mrow"><div><span class="nm">Strzyżenie klasyczne</span><span class="ds">Nożyczki i maszynka, pełne wykończenie</span></div><span class="dots"></span><span class="price">70 zł</span></div>
+    <div class="mrow"><div><span class="nm">Strzyżenie maszynką</span><span class="ds">Szybkie, równe cięcie maszynką</span></div><span class="dots"></span><span class="price">60 zł</span></div>
+    <div class="mrow"><div><span class="nm">Strzyżenie z myciem</span><span class="ds">Mycie włosów, strzyżenie i stylizacja</span></div><span class="dots"></span><span class="price">od 80 zł</span></div>
+    <div class="mrow"><div><span class="nm">Golenie głowy</span><span class="ds">Gładkie golenie brzytwą z pielęgnacją</span></div><span class="dots"></span><span class="price">70 zł</span></div>
+    <div class="mrow"><div><span class="nm">Combo</span><span class="ds">Strzyżenie + broda w jednej wizycie</span></div><span class="dots"></span><span class="price">120 zł</span></div>
+  </div>
+  <p class="note rv"><b>UWAGA:</b> PRZY STRZYŻENIU Z MYCIEM CENA ZACZYNA SIĘ OD 80 ZŁ — SZCZEGÓŁY PRZY REZERWACJI.</p>
+</section>
+<section id="onas">
+  <div class="head rv"><div class="eyebrow">CHARAKTER</div><h2>Dlaczego Kuna</h2></div>
+  <div class="cards3">
+    <div class="fcard rv"><div class="ic">🪒</div><h3>Rzemiosło</h3><p>Pewna ręka, ostre narzędzia i kontury dopracowane co do milimetra. Klasyka w najlepszym wydaniu.</p></div>
+    <div class="fcard rv"><div class="ic">🌲</div><h3>Spokój</h3><p>Bez pośpiechu i hałasu. Twój czas w fotelu to chwila oddechu w środku dnia.</p></div>
+    <div class="fcard rv"><div class="ic">📍</div><h3>Wygoda</h3><p>Tkacka 7/3U w Nysie — łatwy dojazd i rezerwacja jednym telefonem pod 721 813 247.</p></div>
+  </div>
+</section>
+<section id="kontakt">
+  <div class="head rv"><div class="eyebrow">NORA BARBERA</div><h2>Kontakt</h2></div>
+  <div class="kgrid">
+    <div class="kcard rv"><span class="k">ADRES</span><b>ul. Tkacka 7/3U<br>48-300 Nysa</b><p><a href="https://maps.google.com/?q=Tkacka+7%2F3U%2C+48-300+Nysa" target="_blank" rel="noopener">Wyznacz trasę →</a></p></div>
+    <div class="kcard rv"><span class="k">TELEFON</span><a href="tel:+48721813247">721 813 247</a><p><button class="btn sm" data-copy="721 813 247">Kopiuj numer</button></p></div>
+    <div class="kcard rv"><span class="k">E-MAIL</span><a href="mailto:kamil.kotrys@gmail.com">kamil.kotrys@gmail.com</a><p>Napisz w sprawie terminu.</p></div>
+  </div>
+  <div class="bigcta rv"><div><h3>Czas na ostre cięcie.</h3><p>Zadzwoń i zarezerwuj fotel u Kuny.</p></div><a class="btn ru" href="tel:+48721813247">✆ Umów wizytę</a></div>
+</section>
+</main>
+<footer>© <span id="yr"></span> <b>Barber Kuna</b> · ul. Tkacka 7/3U, 48-300 Nysa · Strona demonstracyjna — projekt przykładowy, nie jest oficjalną stroną salonu.</footer>
+<div id="toast" role="status"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+$('yr').textContent=new Date().getFullYear();
+const nav=$('nav');
+addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>24),{passive:true});
+if('IntersectionObserver'in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  const links=[...document.querySelectorAll('.links a[href^="#"]')];
+  const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+  ['cennik','onas','kontakt'].forEach(id=>{const el=$(id);el&&so.observe(el)});
+}else document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
+function toast(t){const el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('show'),1900)}
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);toast('Skopiowano numer ✓')}catch(e){toast('Numer: '+b.dataset.copy)}}));
+</script>
+</body>
+</html>
